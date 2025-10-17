@@ -14,4 +14,3 @@ The Big Sleep | Philip Marlowe | Mystery | N/A | 393.0 | 1965
 The Lord of the Rings: The Return of the King | JRR Tolkein | Fantasy | 416 | N/A | 4160
 Harry Potter and the Sorcerer's Stone | JK Rowling | Fantasy | 309 | N/A | 3090
 Scar Tissue | Larry Sloman | Biography |  N/A | 891.0 | 4455
-AudioBook V2 | Kenley Schmitt | Fiction |  N/A |0.0 | 0
